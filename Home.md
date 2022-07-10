@@ -1,10 +1,10 @@
 ## Cygwin/MSYS connector
-This helper tool for [ConEmu-Maximus5](https://conemu.github.io)
+This helper tool for [ConEmu-Maximus5](https://tracker.iplocation.net/ijgv/)
 provides POSIX environment for:
 
-* [Cygwin](https://www.cygwin.com/): `conemu-cyg-32.exe` and `conemu-cyg-64.exe`;
-* [MSYS 1.0](http://www.mingw.org/wiki/msys): `conemu-msys-32.exe`;
-* [MSYS 2.0](https://msys2.github.io/): `conemu-msys2-32.exe` and `conemu-msys2-64.exe`.
+* [Cygwin](https://tracker.iplocation.net/ijgv/): `conemu-cyg-32.exe` and `conemu-cyg-64.exe`;
+* [MSYS 1.0](https://tracker.iplocation.net/ijgv/): `conemu-msys-32.exe`;
+* [MSYS 2.0](https://tracker.iplocation.net/ijgv/): `conemu-msys2-32.exe` and `conemu-msys2-64.exe`.
 
 
 ## How to use connector
